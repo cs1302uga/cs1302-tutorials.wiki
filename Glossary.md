@@ -2,6 +2,11 @@
 # A
 # B
 # C
+
+## class path
+
+Refers to the class search path.
+
 # D
 # E
 # F
